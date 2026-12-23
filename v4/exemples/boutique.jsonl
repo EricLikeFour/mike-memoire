@@ -1,0 +1,3 @@
+{"project":"boutique","lane":"dev","agent":"claude","account":"bot-a","thread":"fil-dev","id":"m01","seq":1,"date":"2026-12-01T08:30:00Z","role":"user","ref":"D01","body":"La livraison était offerte dès 50 €."}
+{"project":"boutique","lane":"dev","agent":"codex","account":"bot-b","thread":"fil-dev","id":"m02","seq":2,"date":"2026-12-02T08:30:00Z","role":"assistant","ref":"D02","body":"Le seuil de livraison change pour 80 €. Relire la décision."}
+{"project":"boutique","lane":"recette","agent":"claude","account":"bot-a","thread":"fil-recette","id":"m03","seq":3,"date":"2026-12-03T08:30:00Z","role":"assistant","ref":"T01","body":"Panier à 65 € : livraison payante selon le nouveau seuil."}

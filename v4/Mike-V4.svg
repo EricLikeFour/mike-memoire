@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="2025" viewBox="0 0 1080 1350">
+<title>Mike V4 · Deux IA, une mémoire commune</title>
+<desc>Une décision validée reste dans Obsidian. La recherche d’un échange via SQLite renvoie à la note du bon projet. Une personne arbitre les conflits.</desc>
+<defs><pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#263951"/></pattern></defs>
+<rect width="1080" height="1350" fill="#0c192c"/><rect width="1080" height="1350" fill="url(#dots)"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#fff9eb} .hint{fill:#c5d5e7} .mint{fill:#70eed1} .peach{fill:#ffb68f} .ice{fill:#a6ceff} .b{font-weight:700} .ink{fill:#0c192c} .mono{font-family:Consolas,monospace;font-size:28px;font-weight:700;letter-spacing:1px}</style>
+<g transform="translate(52 32) scale(.7)" fill="#70eed1"><path d="M49 17 V6 H68" stroke="#70eed1" stroke-width="5" fill="none"/><circle cx="70" cy="6" r="6"/><rect y="33" width="110" height="28" rx="8"/><rect x="9" y="15" width="92" height="65" rx="21"/><rect x="19" y="25" width="72" height="41" rx="14" fill="#101c32"/><circle cx="39" cy="44" r="6"/><path d="M61 46 Q68 36 76 46 M49 55 Q55 60 61 55" stroke="#70eed1" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+<text x="146" y="78" class="b" font-size="44">MIKE <tspan class="mint">V4</tspan></text>
+<text x="1026" y="75" class="mono hint" text-anchor="end">ATELIER 01   /   PROTOTYPE</text>
+<text x="49" y="175" font-size="65" class="b">Qui se souvient de quoi ?</text>
+<text x="53" y="230" font-size="35" class="hint">Claude et Codex travaillent sur les mêmes projets.</text>
+<rect x="51" y="270" width="978" height="113" rx="22" fill="#192d47" stroke="#486281" stroke-width="2"/>
+<text x="80" y="317" font-size="32" class="mono ice">01   CHOISIR LE PROJET</text>
+<text x="80" y="361" font-size="33">Boutique</text><text x="240" y="361" font-size="32" class="hint">ou</text><text x="296" y="361" font-size="33">Club</text>
+<text x="991" y="357" text-anchor="end" font-size="32" class="hint">Un dossier et une base par projet</text>
+<text x="54" y="439" class="mono ice">02   UN COULOIR PAR RÔLE</text>
+<g transform="translate(52,465)"><rect width="310" height="116" rx="19" fill="#1c3553"/><text x="155" y="47" text-anchor="middle" font-size="36" class="b">Piloter</text><text x="155" y="89" text-anchor="middle" font-size="30" class="hint">fixer le périmètre</text></g><g transform="translate(385,465)"><rect width="310" height="116" rx="19" fill="#1c3553"/><text x="155" y="47" text-anchor="middle" font-size="36" class="b">Développer</text><text x="155" y="89" text-anchor="middle" font-size="30" class="hint">écrire le correctif</text></g><g transform="translate(718,465)"><rect width="310" height="116" rx="19" fill="#1c3553"/><text x="155" y="47" text-anchor="middle" font-size="36" class="b">Tester</text><text x="155" y="89" text-anchor="middle" font-size="30" class="hint">vérifier le résultat</text></g>
+<g stroke="#86a4c7" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M207 581 V609 H873 V581 M540 581 V609 M289 609 V639 m-11 -11 11 11 11 -11 M790 609 V639 m-11 -11 11 11 11 -11"/></g>
+<rect x="52" y="650" width="474" height="323" rx="24" fill="#103539" stroke="#368579" stroke-width="2"/>
+<rect x="553" y="650" width="474" height="323" rx="24" fill="#302b36" stroke="#9f7061" stroke-width="2"/>
+<g transform="translate(80 0)"><text y="705" class="mono mint">03A   RÈGLE EN VIGUEUR</text><text y="775" class="b" font-size="54">Obsidian</text>
+<text y="830" font-size="34">Lire la fiche de reprise,</text><text y="873" font-size="34">puis la décision active.</text>
+<text y="938" class="mint b" font-size="33">D02 • seuil de 80 €</text></g>
+<g transform="translate(581 0)"><text y="705" class="mono peach">03B   SI BESOIN DU PASSÉ</text><text y="775" class="b" font-size="51">SQLite + FTS5</text>
+<text y="830" font-size="34">Retrouver un échange</text><text y="873" font-size="34">et sa source datée.</text>
+<text y="938" class="peach b" font-size="33">D01 • ancien seuil de 50 €</text></g>
+<path d="M289 973 V995 H790 V973 M540 995 V1024 m-11 -11 11 11 11 -11" stroke="#86a4c7" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="52" y="1037" width="976" height="150" rx="23" fill="#70eed1"/>
+<text x="84" y="1087" class="mono ink">04   EXEMPLE FICTIF   /   BOUTIQUE</text>
+<text x="83" y="1150" font-size="43" class="ink b">Panier de 65 € → livraison payante.</text>
+<text x="53" y="1256" font-size="36" class="b">Deux règles actives ? L’IA s’arrête.</text>
+<text x="53" y="1304" font-size="34" class="hint">L’humain tranche et met la décision à jour.</text>
+<text x="1025" y="1256" text-anchor="end" class="mono mint">@EricLikeFour</text>
+</svg>

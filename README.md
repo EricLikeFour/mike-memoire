@@ -1,5 +1,7 @@
 # Mike · Une mémoire qu’on peut corriger
 
+> **Mike V4** · [Partager la mémoire entre Claude et Codex avec Obsidian et SQLite](v4/README.md) · [Télécharger le kit de démonstration](https://raw.githubusercontent.com/EricLikeFour/mike-memoire/main/v4/Mike-V4-kit.zip)
+
 Une IA écrit « migration réussie ». Vous ouvrez sa note et vous découvrez qu’elle a seulement vérifié le total. Comment faire pour que la conversation suivante ne reparte pas avec la mauvaise conclusion ?
 
 Ce petit projet fictif tient dans quatre fichiers texte. Les montants sont inventés. Le dossier fonctionne dans Obsidian, sur GitHub et avec un éditeur de texte.

@@ -1,0 +1,7 @@
+*.sqlite*
+*.db*
+__pycache__/
+.obsidian/
+*.bak
+local/
+
