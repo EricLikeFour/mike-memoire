@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Retrouver une citation · Mike</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#12273d;font:17px/1.5 system-ui,sans-serif}
+main{width:min(920px,92%);margin:3vh auto}header{background:#10263b;color:white;border-radius:20px;padding:24px 30px}
+strong{font-size:.8rem;color:#71f2cb;letter-spacing:.1em}h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.1;margin:.5em 0}
+p{margin:.5em 0}label{display:block;font-weight:700;margin:18px 0 6px}
+textarea{width:100%;border:1px solid #6f8595;border-radius:10px;font:inherit;padding:12px;display:block;resize:vertical}
+button{font:inherit;font-weight:650;cursor:pointer;border:none;padding:12px 20px;border-radius:10px;margin:16px 8px 8px 0;background:#006456;color:white}
+button+button{background:#dce6ee;color:#10263b}:focus-visible{outline:3px solid #c24e0b;outline-offset:3px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:white;border-left:5px solid #00755c;font:inherit}
+#etat{font-weight:bold}small{display:block;margin:10px 0;color:#415267}mark{background:#b4f4dc;color:#10263b}
+</style><main><header><strong>MIKE &nbsp; / &nbsp; RELECTURE LOCALE</strong><h1>La citation figure-t-elle dans la transcription ?</h1>
+<p>Retrouvez les mots dans la transcription. Relisez ensuite le contexte pour déterminer si quelqu’un s’est engagé.</p></header>
+<label for="source">1 · Transcription</label><textarea id="source" rows="7" spellcheck="false" autocomplete="off" placeholder="Collez le texte en conservant les noms et les repères temporels."></textarea>
+<label for="quote">2 · Citation à retrouver</label><textarea id="quote" rows="2" spellcheck="false" autocomplete="off" placeholder="Collez les mots exacts, sans les guillemets qui les entourent."></textarea>
+<button id="go">Retrouver la citation</button><button id="clear">Effacer</button>
+<small>La page travaille hors ligne. Elle conserve les accents, la ponctuation et la casse, et harmonise les espaces.</small>
+<div role="status" id="etat"></div><section id="matches"></section>
+<p>Avant de conclure, vérifiez qui parle, les conditions, la réponse à la question et toute correction ultérieure.</p></main>
+<script>
+function locate(src,q){
+ const clean=s=>s.normalize('NFC').replace(/\s+/gu,' ').trim();
+ const key=clean(q),lines=src.replace(/\r\n?/g,'\n').split('\n'),starts=[],chunks=[];
+ let pos=0;
+ lines.forEach((v,i)=>{let s=clean(v);if(s){starts.push({i,pos});chunks.push(s);pos+=s.length+1}});
+ const full=chunks.join(' '),hits=[];
+ if(!full||!key)return null;
+ let count=0,start=0,k=0;
+ while((start=full.indexOf(key,start))!==-1){
+   count++;
+   if(count<=5){
+     while(k+1<starts.length&&starts[k+1].pos<=start)k++;
+     let j=k;while(j+1<starts.length&&starts[j+1].pos<start+key.length)j++;
+     hits.push({from:starts[k].i,to:starts[j].i})
+   }
+   start+=key.length;
+ }
+ return {lines,hits,count};
+}
+const el=id=>document.getElementById(id);
+function reset(){el('matches').replaceChildren();el('etat').textContent=''}
+el('source').oninput=el('quote').oninput=reset;
+el('clear').onclick=()=>{el('source').value=el('quote').value='';reset();el('source').focus()};
+el('go').onclick=()=>{
+ reset();const r=locate(el('source').value,el('quote').value);
+ el('etat').textContent=!r?'Remplissez les deux champs.':!r.count?'Aucune correspondance. Vérifiez la transcription ou classez ce point dans « À trancher ».':r.count+' occurrence(s). '+(r.count>5?'Les cinq premières sont affichées. ':'')+'Les lignes surlignées contiennent la citation. Vérifiez le sens.';
+ if(!r)return;
+ for(const {from,to} of r.hits){
+ let p=document.createElement('pre');
+ for(let i=Math.max(0,from-2);i<Math.min(r.lines.length,to+3);i++){
+ const row=document.createElement(i>=from&&i<=to?'mark':'span');row.textContent=(i+1)+' · '+r.lines[i];p.append(row,'\n')
+ }
+ el('matches').append(p)
+ }
+};
+</script></html>

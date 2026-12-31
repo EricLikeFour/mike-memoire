@@ -1,0 +1,1 @@
+For each decision in the minutes, locate the exact words in the transcript. Check for explicit agreement and verify the speaker’s authority, conditions and later changes. If in doubt, flag the item as open and request confirmation. Otherwise, record the decision, quote, speaker and timestamp. Include only confirmed actions and deadlines.
